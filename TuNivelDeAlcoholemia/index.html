@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>TP Alcoholemia</title>
+	<script type="text/javascript" src="./index.js"></script>
+	<link rel="stylesheet" href="./index.css">
+</head>
+<body>
+	<form onsubmit="devolver(event)" id="form">
+	<div class="fondo">
+		<p>TP Alcoholemia</p>
+	
+	<div class="form">
+		
+		  <input type="radio" name="sexo" value="M">
+		  <label  for="M">Masculino</label><br>
+		
+		
+		  <input type="radio" name="sexo" value="F">
+		  <label for="F">Femenino</label><br>
+		  <!-- agregar genero normal -->
+		  <input type="radio" name="sexo" value="N">
+		  <label for="N">Prefiero no decirlo</label><br>
+		<!-- -->
+		
+		</div>
+		<div class="IngreInfo">
+		<div class="peso">
+		<p>Peso</p>
+		
+		<input type="number" name="peso"></input><br/>
+			</div>
+		<div class="altura">
+		<p>Altura</p>
+		<input type="number" name="altura"></input><br/>
+			</div>
+			<div class="bebida">
+		<p>Bebidas</p>
+		<div id="bebidas">
+		
+		</div>
+		<button type="button" onclick="agregar_bebida()">Agregar bebida</button>
+		<button type="submit" name="submit">Sumbit</button>
+		<div id="calcular_alcoholemia">
+			
+		</div>
+	</div>
+	</div>
+
+	<p id="num_alcoholemia"></p>
+	
+</div>
+	</form>
+	<script type="text/javascript">agregar_bebida();document.getElementById("btn0").remove()</script>
+</body>
+</html>

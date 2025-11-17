@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>ESTAS RE PASADO DE ALCOHOL</title>
+</head>
+<body>
+	<p>(Estado)</p>
+</body>
+<script type="text/javascript">
+	function print(text){	
+		k=document.getElementsByTagName("p")[0];
+		k.innerText=text;
+	}
+	alcol=window.location.href
+	alcol=alcol.substring(alcol.indexOf("=")+1)
+	if(alcol > 4){
+		print("muerte")
+	}else if(alcol > 3){
+		print("coma")
+	} else if (alcol > 2){
+		print("confusion")
+	} else if (alcol > 1){
+		print("mareos")
+	} else{
+		print("Inestabilidad emocional");
+	}
+</script>
+</html>

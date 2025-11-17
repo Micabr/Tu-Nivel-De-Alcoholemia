@@ -1,0 +1,80 @@
+body{
+  background:transparent;
+  padding: 0 10px;
+  background-image: url(./imagenes/alcohol-bar-beer-beverage.jpg);
+  }
+
+
+.fondo {
+    max-width: 800px;
+    width: 100%;
+    background: #ffffff;
+    margin: 30px auto;
+    padding: 40px;
+    box-shadow: 1px 1px 2px rgba(0, 0,0,0.125);
+    border-radius: 10px;
+    text-align: center;
+    font-size:x-large;
+    font-weight: bold;
+  }
+.form{
+  display:flex;
+    align-items: center;
+    flex-direction: column; 
+    flex-direction: row;
+    justify-content: center;
+    width: 100%;
+    min-height: 100%;
+    color: black;
+    font-weight: bold;
+    white-space:pre-wrap;
+    font-size:large;
+
+}
+
+.IngreInfo{
+  display: flex;
+  align-items: center;
+  flex-direction: column; 
+  justify-content: center;
+  width: 100%;
+  min-height: 100%;
+  padding: 2%;
+  color: black;
+  font-weight: bold;
+}
+.peso{
+  display: flex;
+  align-items: center;
+  flex-direction:row; 
+  text-align: left;
+  justify-content: center;
+  width: 100%;
+  min-height: 100%;
+  padding: 2%;
+  color: black;
+  font-weight: bold;
+}
+.altura{
+  display: flex;
+  align-items: center;
+  flex-direction:row; 
+  text-align: left;
+  justify-content: center;
+  width: 100%;
+  min-height: 100%;
+  padding: 2%;
+  color: black;
+  font-weight: bold;
+}
+.bebida{
+  display: flex;
+  align-items: center;
+  flex-direction:row; 
+  justify-content: center;
+  width: 100%;
+  min-height: 100%;
+  padding: 2%;
+  color: black;
+  font-weight: bold;
+}
